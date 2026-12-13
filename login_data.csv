@@ -1,0 +1,11 @@
+username,status
+user01,Success
+user02,Failed
+user01,Failed
+user02,Failed
+user02,Failed
+user03,Success
+user01,Failed
+user02,Failed
+user03,Failed
+user01,Success
