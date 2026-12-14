@@ -28,7 +28,7 @@ def login_attempt_analyzer():
                    print(f"{user} is suspicious with {count} failed attempts.")
                    found_suspicious = True
 
-            if not found_suspicious:
+            if(not found_suspicious):
                    print("No suspicious accounts found.")
 
     except FileNotFoundError:
